@@ -1,0 +1,54 @@
+module.exports = async (sock, from, pushName) => {
+const menu = `
+╭━━━〔 ✦ 𝗦𝗔𝗖𝗥𝗜𝗙𝗜𝗖𝗘-𝗠𝗗 ✦ 〕━━━╮
+┃  𝙎𝙈𝘼𝙍𝙏 𝙒𝙃𝘼𝙏𝙎𝘼𝙋𝙋 𝘾𝙊𝙈𝙈𝘼𝙉𝘿 𝘾𝙀𝙉𝙏𝙀𝙍  ┃
+┃  ⚡ Powered by COOLGUY TECH ⚡  ┃
+╰━━━━━━━━━━━━━━━━━━━━━━━━━━━━╯
+
+┌─〔 𝗟𝗜𝗩𝗘 𝗦𝗧𝗔𝗧𝗨𝗦 〕──────────────┐
+│ ◈ User    : ${pushName}
+│ ◈ Bot     : SACRIFICE-MD
+│ ◈ Owner   : COOLGUY TECH ⚡
+│ ◈ Mode    : PUBLIC
+│ ◈ Prefix  : .
+│ ◈ 【entity-Baileys¦canonical_name=BAILEYS】 : v6.7.18 FAST
+└─────────────────────────────┘
+
+╭─〔 🤖 𝘼𝙄 〕─⟦ 225 ⟧
+│ ✫ .ai .gpt .gemini .llama .claude .groq .deepseek
+│ ✫ .imagine .dalle .vision .define .summarize
+│ ✫ All 225 AI commands work!
+╰─────────────────────────────╯
+╭─〔 🎭 𝘾𝙊𝘿𝙄𝙉𝙂 〕─⟦ 12 ⟧
+│ ◎ .enc .gpass .run-py .run-js .run-c
+╰─────────────────────────────╯
+╭─〔 🔃 𝘾𝙊𝙉𝙑𝙀𝙍𝙏𝙀𝙍 〕─⟦ 54 ⟧
+│ ◈ .topdf .toimg .tovideo .toaudio .ocr .attp
+╰─────────────────────────────╯
+╭─〔 📥 𝘿𝙊𝙒𝙉𝙇𝙊𝘼𝘿𝙎 〕─⟦ 54 ⟧
+│ ✦ .play .ytmp3 .video .spotify .insta .tiktok .fbdl
+╰─────────────────────────────╯
+╭─〔 ❄️ 𝙀𝙁𝙁𝙀𝘾𝙏𝙎 〕─⟦ 29 ⟧
+│ ✪ .glitch .neon .matrix .hacker .fire .gold
+╰─────────────────────────────╯
+╭─〔 👑 𝙊𝙒𝙉𝙀𝙍 〕─⟦ 333 ⟧
+│ ✥ .mode .broadcast .restart .block .setprefix
+╰─────────────────────────────╯
+╭─〔 ⚽️ 𝙁𝙊𝙊𝙏𝘽𝘼𝙇𝙇 〕─⟦ 35 ⟧
+│ ❅ .epl .laliga .bundesliga .seriea .ucl .fifa
+╰─────────────────────────────╯
+╭─〔 🎆 𝙈𝙀𝘿𝙄𝘼 〕─⟦ 78 ⟧
+│ ◇ .sticker .removebg .remini .blur .bass .circle
+╰─────────────────────────────╯
+╭─〔 📌 𝙂𝘼𝙈𝙀𝙎 〕─⟦ 56 ⟧
+│ ✠ .daily .balance .trivia .slots .blackjack .chess
+╰─────────────────────────────╯
+╭─〔 👥 𝙂𝙍𝙊𝙐𝙋 〕─⟦ 246 ⟧
+│ ✧ .tagall .kick .promote .demote .mute .open
+│ ✧ .antilink .antibadword .welcome .gclink .gcinfo
+╰─────────────────────────────╯
+
+> © SACRIFICE-MD | Powered by COOLGUY TECH ⚡
+`
+await sock.sendMessage(from,{text:menu})
+}
