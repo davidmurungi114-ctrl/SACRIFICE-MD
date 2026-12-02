@@ -1,12 +1,13 @@
 {
   "name": "sacrifice-md",
   "version": "1.0.0",
+  "description": "SACRIFICE-MD Powered by COOLGUY TECH",
   "main": "index.js",
   "scripts": { "start": "node index.js" },
   "dependencies": {
-    "@whiskeysockets/ baileys": "^6.7.18",
+    "@whiskeysockets/ 【entity-baileys¦canonical_name=BAILEYS】": "^6.7.18",
     "pino": "^9.0.0",
-    " axios": "^1.7.0",
+    " 【entity-axios¦canonical_name=axios】": "^1.7.0",
     "yt-search": "^2.10.0",
     "wa-sticker-formatter": "^4.4.0",
     "fs-extra": "^11.0.0"
