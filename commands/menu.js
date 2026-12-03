@@ -1,5 +1,10 @@
+const config = require('../config')
+
 module.exports = async (sock, from, pushName) => {
-const menu = `
+const start = Date.now()
+const speed = (Date.now() - start).toFixed(4)
+
+const header = `
 ╭━━━〔 ✦ 𝗦𝗔𝗖𝗥𝗜𝗙𝗜𝗖𝗘-𝗠𝗗 ✦ 〕━━━╮
 ┃  𝙎𝙈𝘼𝙍𝙏 𝙒𝙃𝘼𝙏𝙎𝘼𝙋𝙋 𝘾𝙊𝙈𝙈𝘼𝙉𝘿 𝘾𝙀𝙉𝙏𝙀𝙍  ┃
 ┃  ⚡ Powered by COOLGUY TECH ⚡  ┃
@@ -10,13 +15,14 @@ const menu = `
 │ ◈ Bot     : SACRIFICE-MD
 │ ◈ Owner   : COOLGUY TECH ⚡
 │ ◈ Mode    : PUBLIC
-│ ◈ Speed   : 0.0032 ms
+│ ◈ Speed   : ${speed} ms
 │ ◈ Prefix  : .
 │ ◈ Modules : 2711
 │ ◈ Native  : 522
 │ ◈ Added   : 2189
-└─────────────────────────────┘
+└─────────────────────────────┘`
 
+const menu = `
 ┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈┈
 ╭─〔 🤖 𝘼𝙄 〕─⟦ 225 ⟧
 │ ✫ 𝗔𝗶
@@ -336,7 +342,7 @@ const menu = `
 │ ✦ 𝗪𝗵𝗮𝘁𝘀𝗼𝗻𝗴
 │ ✦ 𝗜𝗻𝘀𝘁𝗮
 │ ✦ 𝗜𝗴𝗱𝗹
-│ ✫ 𝗜𝗻𝘀𝘁𝗮𝗴𝗿𝗮𝗺
+│ ✦ 𝗜𝗻𝘀𝘁𝗮𝗴𝗿𝗮𝗺
 │ ✦ 𝗜𝗴
 │ ✦ 𝗜𝗻𝘀𝘁𝗮𝟮
 │ ✦ 𝗜𝗴𝗱𝗹𝟮
@@ -406,6 +412,18 @@ const menu = `
 │ ✪ 𝗚𝗼𝗹𝗱
 │ ✪ 𝗖𝗵𝗶𝗹𝗱
 ╰─────────────────────────────╯
+
+> Type .menu2 for Part 2
+> Powered by COOLGUY TECH ⚡
 `
-await sock.sendMessage(from,{text:menu})
+
+  // 1) PIC + HEADER — YOUR NEW PIC!
+  try {
+    await sock.sendMessage(from, { image: { url: config.menuImage }, caption: header })
+  } catch {
+    await sock.sendMessage(from, { text: header })
   }
+
+  // 2) FULL MENU TEXT — AFTER PIC
+  await sock.sendMessage(from, { text: menu })
+}
