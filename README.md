@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://i.ibb.co/vxQZ3txv/IMG-20261202-WA7974.jpg" width="100%" />
+  <img src="https://files.catbox.moe/teeata.jpg" width="100%" />
 </p>
 
 <h1 align="center">⚡ SACRIFICE-MD ⚡</h1>
@@ -20,13 +20,13 @@
 
 ### 🔥 ABOUT SACRIFICE-MD
 
-> **SACRIFICE-MD** is a powerful WhatsApp bot built with **Baileys** by **COOLGUY TECH ⚡**
+> **SACRIFICE-MD** is a powerful WhatsApp bot built with **【entity-Baileys¦canonical_name=Baileys】** by **COOLGUY TECH ⚡**
 >
 > - 🤖 225+ AI Commands
 > - 🎭 Coding, Converter, Downloads, Effects
 > - 👑 Owner, Football, Media, Games, Group
 > - 🎬 `.stickervoice` — Video Sticker With Voice
-> - 🖼️ `.menu` with YOUR DP on top!
+> - 🖼️ `.menu` with YOUR NEW PIC on top!
 > - 👥 `.add META AI` — Add Meta AI to any group
 
 ---
@@ -35,8 +35,8 @@
 
 | Command | What Happens |
 | --- | --- |
-| `.menu` | Shows Part 1 + Your DP |
-| `.menu2` | Shows Part 2 + Your DP |
+| `.menu` | Shows Part 1 + Your New Pic |
+| `.menu2` | Shows Part 2 + Your New Pic |
 | `.ping` | Check if bot is online |
 | `.ai hello` | Chat with AI |
 | `.play Faded` | Search YouTube |
