@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="https://files.catbox.moe/teeata.jpg" width="100%" />
+  <img src="assets/menu.jpg" width="100%" />
 </p>
 
 <h1 align="center">⚡ SACRIFICE-MD ⚡</h1>
 
 <p align="center">
-  <b>SMART WHATSAPP COMMAND CENTER</b><br>
+  <b>SMART 【entity-WHATSAPP¦canonical_name=WhatsApp】 COMMAND CENTER</b><br>
   <b>Powered by COOLGUY TECH ⚡</b>
 </p>
 
@@ -26,7 +26,7 @@
 > - 🎭 Coding, Converter, Downloads, Effects
 > - 👑 Owner, Football, Media, Games, Group
 > - 🎬 `.stickervoice` — Video Sticker With Voice
-> - 🖼️ `.menu` with YOUR NEW PIC on top!
+> - 🖼️ `.menu` with YOUR PIC on top!
 > - 👥 `.add META AI` — Add Meta AI to any group
 
 ---
@@ -35,8 +35,8 @@
 
 | Command | What Happens |
 | --- | --- |
-| `.menu` | Shows Part 1 + Your New Pic |
-| `.menu2` | Shows Part 2 + Your New Pic |
+| `.menu` | Shows Part 1 + Your Pic |
+| `.menu2` | Shows Part 2 + Your Pic |
 | `.ping` | Check if bot is online |
 | `.ai hello` | Chat with AI |
 | `.play Faded` | Search YouTube |
@@ -51,7 +51,7 @@
 ```bash
 pkg update && pkg upgrade -y
 pkg install nodejs ffmpeg git -y
-git clone https://github.com/YOUR-USERNAME/SACRIFICE-MD
+git clone https://github.com/davidmurungi/SACRIFICE-MD
 cd SACRIFICE-MD
 npm install
 node index.js
